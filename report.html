@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Lost Item</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Report Lost Item</h1>
+  <a href="index.html" class="back-btn">← Back to Home</a>
+</header>
+
+<main class="container">
+  <form id="reportForm" class="card">
+
+    <label>Item Name</label>
+    <input type="text" id="itemName" required>
+
+    <label>Description</label>
+    <textarea id="itemDesc" required></textarea>
+
+    <label>Last Seen Location</label>
+    <input type="text" id="itemLocation" required>
+
+    <label>Contact (Phone or Email)</label>
+    <input type="text" id="itemContact" required>
+
+    <label>Upload Item Image</label>
+    <input type="file" id="itemImage" accept="image/*" required>
+
+    <button class="btn">Submit</button>
+
+  </form>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>

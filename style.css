@@ -1,0 +1,183 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background:linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),url("../images/background.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.header h1 {
+  color: darkorange;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  margin-top: 10px;
+  display: inline-block;
+  color: darkorange;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  color: white;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ABOUT */
+.about {
+  margin-top: 100px;
+  margin-bottom: 30px;
+}
+.about h2{
+  color: darkorange;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background: darkorange;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(255,140,0,0.4);
+}
+
+.btn:hover {
+  background: white;
+  color: darkorange;
+}
+
+.outline {
+  background: transparent;
+  border: 2px solid darkorange;
+}
+
+/* CARD */
+.card {
+  background: white;
+  color: black;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(255,140,0,0.4);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  outline: 0px;
+  margin-bottom: 15px;
+}
+
+/* ITEM LIST */
+.item-list li {
+  list-style: none;
+  background: white;
+  color: black;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255,140,0,0.4);
+}
+
+.item-list img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* STATUS */
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.lost {
+  background: #ffe0c2;
+  color: darkorange;
+}
+
+.found {
+  background: #d1f7d1;
+  color: green;
+}
+
+/* ACTION BUTTONS */
+.item-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.small-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.mark {
+  background: green;
+  color: white;
+}
+
+.delete {
+  background: crimson;
+  color: white;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 200px;
+  text-align: center;
+  padding: 15px;
+  background: rgba(255,255,255,0.9);
+  color: black;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+  }
+    .back-btn {
+      display: block;
+      text-align: center;
+    }
+  
+}
